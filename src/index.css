@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-tierra: #8B4513;
+  --color-ocre: #CC7722;
+  --color-dorado: #DAA520;
+  --color-cobre: #B87333;
+  --color-verde-coca: #2D5016;
+  --color-terracota: #E2725B;
+  --color-crema: #F5F5DC;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  @apply bg-gradient-to-br from-amber-50 to-orange-50 text-gray-900;
+}
+
+.font-playfair {
+  font-family: 'Playfair Display', serif;
+}
+
+.pattern-inca {
+  background-image: 
+    linear-gradient(45deg, transparent 25%, rgba(218, 165, 32, 0.1) 25%, rgba(218, 165, 32, 0.1) 50%, transparent 50%, transparent 75%, rgba(218, 165, 32, 0.1) 75%),
+    linear-gradient(-45deg, transparent 25%, rgba(184, 115, 51, 0.1) 25%, rgba(184, 115, 51, 0.1) 50%, transparent 50%, transparent 75%, rgba(184, 115, 51, 0.1) 75%);
+  background-size: 20px 20px;
+}
+
+.text-gradient-inca {
+  background: linear-gradient(135deg, var(--color-dorado), var(--color-cobre), var(--color-terracota));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.shadow-inca {
+  box-shadow: 0 10px 25px rgba(139, 69, 19, 0.2), 0 6px 10px rgba(218, 165, 32, 0.1);
+}
+
+.border-inca {
+  border: 2px solid;
+  border-image: linear-gradient(45deg, var(--color-dorado), var(--color-cobre)) 1;
+}
+
+.bg-inca-pattern {
+  background: 
+    radial-gradient(circle at 25% 25%, rgba(218, 165, 32, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 75% 75%, rgba(184, 115, 51, 0.1) 0%, transparent 50%),
+    linear-gradient(135deg, rgba(139, 69, 19, 0.05) 0%, rgba(226, 114, 91, 0.05) 100%);
+}
